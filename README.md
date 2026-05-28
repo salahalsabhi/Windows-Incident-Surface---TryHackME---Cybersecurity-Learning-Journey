@@ -224,8 +224,8 @@ Firewall Rules
 Findings
 AnyDesk-related rules
 Suspicious path-based rules
----
----
+
+
 ## 🔄 Boot-Time Persistence
 Autoruns Boot Entries
 .\autorunsc64.exe -a b * -h
@@ -337,7 +337,7 @@ ATT&CK mapping
 IOC discovery
 Incident correlation
 🎯 Final Takeaways
----
+
 ---
 This investigation demonstrated how multiple low-level Windows artifacts can be correlated to uncover attacker persistence and suspicious activity.
 
