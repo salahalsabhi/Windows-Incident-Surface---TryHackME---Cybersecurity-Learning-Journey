@@ -115,6 +115,7 @@ Windows-Incident-Surface-TryHackMe/
 #####  🔍 Investigation Workflow
 ---
 ### 1️⃣ Environment Variables Analysis
+
 Dump Environment Variables
 set > env_vars.txt
 type env_vars.txt
@@ -131,6 +132,7 @@ History shredding
 Credential registry modification
 ---
 ### 2️⃣ PowerShell Profile Investigation
+
 Locate PowerShell
 where powershell.exe
 Check Existing Profiles
@@ -146,10 +148,12 @@ PowerShell history destruction
 WDigest credential modification
 ---
 ### 3️⃣ Restore Clean PowerShell Profile
+
 ren PS-DFIR-Profile.ps1 profile.ps1
 copy profile.ps1 C:\Windows\System32\WindowsPowerShell\v1.0\
 ---
 ### 4️⃣ Loaded PowerShell Modules
+
 Enumerate Modules
 Get-Module
 Get-Module -ListAvailable
