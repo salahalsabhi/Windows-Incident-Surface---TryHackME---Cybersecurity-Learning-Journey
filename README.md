@@ -88,26 +88,28 @@ Windows-Incident-Surface-TryHackMe/
 ---
 ## ⚔️ MITRE ATT&CK Techniques Observed
 ---
-Technique	Description
-T1546.013	PowerShell Profile Persistence
-T1070.003	Clear Command History
-T1070.001	Clear Windows Event Logs
-T1562.002	Disable Security Tools
-T1552.002	Credentials in Registry
-T1574.007	PATH / Environment Variable Hijacking
-T1136	Create Account
-T1098	Account Manipulation
-T1078	Valid Accounts
-T1039	Data from Network Shared Drive
-T1570	Lateral Tool Transfer
-T1021	Remote Services
-T1080	Taint Shared Content
-T1546	Event Triggered Execution
-T1055	Process Injection
-T1036.009	Break Process Trees
-T1484.001	Domain / Policy Modification
-TA0011	Command and Control
-TA0008	Lateral Movement
+| Technique | Description                           |
+| --------- | ------------------------------------- |
+| T1546.013 | PowerShell Profile Persistence        |
+| T1070.003 | Clear Command History                 |
+| T1070.001 | Clear Windows Event Logs              |
+| T1562.002 | Disable Security Tools                |
+| T1552.002 | Credentials in Registry               |
+| T1574.007 | PATH / Environment Variable Hijacking |
+| T1136     | Create Account                        |
+| T1098     | Account Manipulation                  |
+| T1078     | Valid Accounts                        |
+| T1039     | Data from Network Shared Drive        |
+| T1570     | Lateral Tool Transfer                 |
+| T1021     | Remote Services                       |
+| T1080     | Taint Shared Content                  |
+| T1546     | Event Triggered Execution             |
+| T1055     | Process Injection                     |
+| T1036.009 | Break Process Trees                   |
+| T1484.001 | Domain / Policy Modification          |
+| TA0011    | Command and Control                   |
+| TA0008    | Lateral Movement                      |
+
 ---
 ---
 #####  🔍 Investigation Workflow
