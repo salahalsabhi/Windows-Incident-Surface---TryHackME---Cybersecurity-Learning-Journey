@@ -113,7 +113,7 @@ Windows-Incident-Surface-TryHackMe/
 ---
 ---
 #####  🔍 Investigation Workflow
----
+
 ### 1️⃣ Environment Variables Analysis
 
 Dump Environment Variables
@@ -130,7 +130,7 @@ Modified PowerShell profile
 Event log clearing
 History shredding
 Credential registry modification
----
+
 ### 2️⃣ PowerShell Profile Investigation
 
 Locate PowerShell
@@ -146,12 +146,12 @@ Indicators
 Event log deletion
 PowerShell history destruction
 WDigest credential modification
----
+
 ### 3️⃣ Restore Clean PowerShell Profile
 
 ren PS-DFIR-Profile.ps1 profile.ps1
 copy profile.ps1 C:\Windows\System32\WindowsPowerShell\v1.0\
----
+
 ### 4️⃣ Loaded PowerShell Modules
 
 Enumerate Modules
@@ -161,8 +161,9 @@ Findings
 powershell-yaml
 Pester
 PSReadLine
----
+
 ### 5️⃣ System Profiling
+
 Network Information
 Get-CimInstance win32_networkadapterconfiguration -Filter IPEnabled=TRUE
 OS Information
@@ -170,7 +171,7 @@ Get-CimInstance -ClassName Win32_OperatingSystem
 Timezone
 Get-Date
 Get-TimeZone
----
+
 ### 6️⃣ Group Policy Analysis
 Export RSOP Report
 Get-GPResultantSetOfPolicy -ReportType HTML
@@ -179,6 +180,7 @@ Suspicious security policies
 Potentially weakened defenses
 
 ### 7️⃣ User & Session Investigation
+
 Enumerate Users
 Get-LocalUser
 Findings
@@ -193,8 +195,9 @@ Logged-in Sessions
 Findings
 Guest session active
 Multiple administrator sessions
----
+
 ### 8️⃣ Network Connections Analysis
+
 Active TCP Connections
 Get-NetTCPConnection |
 select Local*, Remote*, State, OwningProcess,
@@ -205,8 +208,9 @@ ssh.exe
 AnyDesk
 INITIAL_LANTERN.exe
 Temp directory execution
----
+
 ### 9️⃣ Network Shares
+
 Get-CimInstance -Class Win32_Share
 Findings
 Default administrative shares only
